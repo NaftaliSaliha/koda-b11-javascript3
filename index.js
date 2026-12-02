@@ -1,20 +1,43 @@
-let c = 20
+let from = "r"
+let to = "c"
+let s = 5
+
+let c = 0
 let r = 0
 let f = 0
 let k = 0
 
-const rumus = {
-    r : (4/5)*c,
-    f : (9/5*c)+32,
-    k : c+273.15
+const rumusc = {
+    c : s,
+    r : (4/5)*s,
+    f : (9/5*s)+32,
+    k : s+273.15
 }
 
-r = rumus.r
-f = rumus.f
-k = rumus.k
+const rumusr = {
+    c : (5/4)*s,
+    r : s,
+    f : (9/4*s)+32,
+    k : (5/4*s)+273.15
+}
 
-const suhu = [r, f, k]
+if (from == "c") {
+    c = rumusc.c
+    r = rumusc.r
+    f = rumusc.f
+    k = rumusc.k
+} else if (from == "r") {
+    c = rumusr.c
+    r = rumusr.r
+    f = rumusr.f
+    k = rumusr.k
+} else {
+    console.log("Not Found")
+}
 
-console.log("R = ", suhu[0])
-console.log("F = ", suhu[1])
-console.log("K = ", suhu[2])
+const suhu = [c, r, f, k]
+
+console.log("C = ", suhu[0])
+console.log("R = ", suhu[1])
+console.log("F = ", suhu[2])
+console.log("K = ", suhu[3])
