@@ -37,14 +37,19 @@ if (from == "c") {
 
 const suhu = [c, r, f, k]
 
-if (to == "c"){
-    console.log("C = ", suhu[0])
-} else if (to == "r"){
-    console.log("R = ", suhu[1])
-} else if (to == "f") {
-    console.log("F = ", suhu[2])
-} else if (to == "k") {
-    console.log("K = ", suhu[3])
-} else {
-    console.log("Not Found")
+switch (to) {
+    case "c":
+        console.log("C = ", suhu[0])
+        break
+    case "r":
+        console.log("R = ", suhu[1])
+        break
+    case "f":
+        console.log("R = ", suhu[2])
+        break
+    case "k":
+        console.log("R = ", suhu[3])
+        break
+    default:
+        console.log("Not Found")
 }
