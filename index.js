@@ -15,4 +15,6 @@ k = rumus.k
 
 const suhu = [r, f, k]
 
-console.log(suhu)
+console.log("R = ", suhu[0])
+console.log("F = ", suhu[1])
+console.log("K = ", suhu[2])
