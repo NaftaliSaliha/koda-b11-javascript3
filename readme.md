@@ -21,6 +21,11 @@ rumusrk@{ shape: rect, label: "rumusc.k = (5/4*s)+273.15"}
 
 fc@{ shape: diam, label: "from == \"c\"" }
 fr@{ shape: diam, label: "from == \"r\"" }
+tc@{ shape: diam, label: "to == \"c\"" }
+tr@{ shape: diam, label: "to == \"r\"" }
+tf@{ shape: diam, label: "to == \"f\"" }
+tk@{ shape: diam, label: "to == \"k\"" }
+fail2@{ shape: lean-r, label: "Not Found" }
 
 pcc@{ shape: rect, label: "c = rumusc.c" }
 pcr@{ shape: rect, label: "r = rumusc.r" }
@@ -41,9 +46,17 @@ ok@{ shape: lean-r, label: "k" }
 stop@{ shape: framed-circle, label: "Stop" }
 
 start --> from --> to --> s --> rumuscc --> rumuscr --> rumuscf --> rumusck --> rumusrc --> rumusrr --> rumusrf --> rumusrk --> fc
-fc -- ya --> pcc --> pcr --> pcf --> pck --> oc
+fc -- ya --> pcc --> pcr --> pcf --> pck --> tc
+tc -- ya --> oc
+tc -- tidak --> tr
+tr -- ya --> or
+tr -- tidak --> tf
+tf -- ya --> of
+tf -- tidak --> tk
+tk -- ya --> ok --> stop
+tk -- tidak --> fail2 --> stop
 fc -- tidak --> fr
-fr -- ya --> prc --> prr --> prf --> prk --> oc --> or --> of --> ok --> stop
+fr -- ya --> prc --> prr --> prf --> prk --> tc
 fr -- tidak --> fail --> stop
 
 ```
