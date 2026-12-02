@@ -21,18 +21,21 @@ const rumusr = {
     k : (5/4*s)+273.15
 }
 
-if (from == "c") {
-    c = rumusc.c
-    r = rumusc.r
-    f = rumusc.f
-    k = rumusc.k
-} else if (from == "r") {
-    c = rumusr.c
-    r = rumusr.r
-    f = rumusr.f
-    k = rumusr.k
-} else {
-    console.log("Not Found")
+switch (from) {
+    case "c":
+        c = rumusc.c
+        r = rumusc.r
+        f = rumusc.f
+        k = rumusc.k
+        break
+    case "r":
+        c = rumusr.c
+        r = rumusr.r
+        f = rumusr.f
+        k = rumusr.k
+        break
+    default:
+        console.log("Not Found")
 }
 
 const suhu = [c, r, f, k]
