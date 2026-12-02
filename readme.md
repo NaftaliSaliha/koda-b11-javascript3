@@ -47,11 +47,11 @@ stop@{ shape: framed-circle, label: "Stop" }
 
 start --> from --> to --> s --> rumuscc --> rumuscr --> rumuscf --> rumusck --> rumusrc --> rumusrr --> rumusrf --> rumusrk --> fc
 fc -- ya --> pcc --> pcr --> pcf --> pck --> tc
-tc -- ya --> oc
+tc -- ya --> oc --> stop
 tc -- tidak --> tr
-tr -- ya --> or
+tr -- ya --> or --> stop
 tr -- tidak --> tf
-tf -- ya --> of
+tf -- ya --> of --> stop
 tf -- tidak --> tk
 tk -- ya --> ok --> stop
 tk -- tidak --> fail2 --> stop
